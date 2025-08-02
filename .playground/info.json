@@ -1,0 +1,2 @@
+choice ={"a":"Programing","b":"Programing","c":"UNKNOWN","d":"","e":""}
+print(choice[2])
